@@ -1,0 +1,316 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #1e1e2e 0%, #2d2d44 100%);
+  color: #fff;
+  min-height: 100vh;
+  padding-bottom: 50px;
+}
+
+header {
+  text-align: center;
+  padding: 40px 20px;
+  background: rgba(0, 0, 0, 0.3);
+  backdrop-filter: blur(10px);
+}
+
+header h1 {
+  font-size: 3rem;
+  color: #ff6b9d;
+  margin-bottom: 10px;
+  text-shadow: 2px 2px 10px rgba(255, 107, 157, 0.5);
+}
+
+header p {
+  font-size: 1.1rem;
+  color: #c8c8d8;
+}
+
+.search-box {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin: 30px auto;
+  max-width: 600px;
+  padding: 0 20px;
+}
+
+#searchInput {
+  flex: 1;
+  padding: 15px 20px;
+  border: none;
+  border-radius: 50px;
+  font-size: 1rem;
+  outline: none;
+  background: #fff;
+  color: #333;
+}
+
+#searchBtn {
+  padding: 15px 35px;
+  background: linear-gradient(135deg, #ff6b9d 0%, #ff4d7d 100%);
+  color: #fff;
+  border: none;
+  border-radius: 50px;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+#searchBtn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 5px 20px rgba(255, 107, 157, 0.4);
+}
+
+.ongoing-section, #searchResultsSection, #animeDetailSection {
+  max-width: 1400px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+
+.ongoing-section h2, #searchResultsSection h2 {
+  font-size: 2rem;
+  margin-bottom: 30px;
+  color: #ff6b9d;
+  text-align: center;
+}
+
+.anime-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 25px;
+  margin-top: 20px;
+}
+
+.anime-card {
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 15px;
+  overflow: hidden;
+  cursor: pointer;
+  transition: transform 0.3s, box-shadow 0.3s;
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.anime-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 10px 30px rgba(255, 107, 157, 0.3);
+}
+
+.anime-card img {
+  width: 100%;
+  height: 350px;
+  object-fit: cover;
+  display: block;
+}
+
+.anime-info {
+  padding: 20px;
+}
+
+.anime-info h3 {
+  font-size: 1.2rem;
+  margin-bottom: 10px;
+  color: #fff;
+  line-height: 1.4;
+  height: 50px;
+  overflow: hidden;
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+}
+
+.anime-meta {
+  display: flex;
+  gap: 15px;
+  font-size: 0.9rem;
+  color: #c8c8d8;
+  margin-top: 10px;
+}
+
+.anime-meta span {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.hidden {
+  display: none !important;
+}
+
+.message {
+  text-align: center;
+  padding: 20px;
+  font-size: 1.1rem;
+  color: #ff6b9d;
+}
+
+footer {
+  text-align: center;
+  padding: 20px;
+  color: #c8c8d8;
+  margin-top: 50px;
+}
+
+/* Detail Page Styles */
+.back-btn {
+  background: rgba(255, 255, 255, 0.1);
+  color: #fff;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  padding: 12px 25px;
+  border-radius: 50px;
+  font-size: 1rem;
+  cursor: pointer;
+  margin-bottom: 30px;
+  transition: all 0.3s;
+  backdrop-filter: blur(10px);
+}
+
+.back-btn:hover {
+  background: rgba(255, 255, 255, 0.2);
+  transform: translateX(-5px);
+}
+
+/* === DETAIL PAGE STYLING === */
+.detail-container {
+  background: #1e1e2f;
+  color: #f1f1f1;
+  border-radius: 15px;
+  padding: 2rem;
+  max-width: 1000px;
+  margin: 2rem auto;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.4);
+}
+
+.detail-header {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2rem;
+  align-items: flex-start;
+}
+
+.detail-poster {
+  width: 260px;
+  height: auto;
+  border-radius: 12px;
+  box-shadow: 0 0 10px rgba(255, 255, 255, 0.1);
+}
+
+.detail-info {
+  flex: 1;
+}
+
+.detail-info h1 {
+  font-size: 1.8rem;
+  color: #ff66a3;
+  margin-bottom: 1rem;
+}
+
+.detail-info p {
+  margin: 0.4rem 0;
+  font-size: 1rem;
+  line-height: 1.4;
+}
+
+.detail-info strong {
+  color: #ff9ed6;
+}
+
+/* === SINOPSIS === */
+.detail-synopsis {
+  margin-top: 2.5rem;
+}
+
+.detail-synopsis h2 {
+  color: #ff66a3;
+  margin-bottom: 0.5rem;
+  border-left: 4px solid #ff66a3;
+  padding-left: 10px;
+}
+
+.detail-synopsis p {
+  background: #2b2b44;
+  padding: 1rem;
+  border-radius: 10px;
+  line-height: 1.6;
+}
+
+/* === TRAILER === */
+.detail-trailer {
+  margin-top: 2.5rem;
+}
+
+.detail-trailer h2 {
+  color: #ff66a3;
+  margin-bottom: 0.8rem;
+  border-left: 4px solid #ff66a3;
+  padding-left: 10px;
+}
+
+.detail-trailer iframe {
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 0 15px rgba(255, 102, 163, 0.2);
+}
+
+/* === EPISODE LIST === */
+.episodes-section {
+  margin-top: 2.5rem;
+}
+
+.episodes-section h2 {
+  color: #ff66a3;
+  margin-bottom: 1rem;
+}
+
+.episodes-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 1rem;
+}
+
+.episode-card {
+  background: #2b2b44;
+  padding: 1rem;
+  border-radius: 10px;
+  text-align: center;
+  transition: transform 0.2s ease, background 0.2s ease;
+}
+
+.episode-card:hover {
+  transform: translateY(-4px);
+  background: #34345a;
+}
+
+.episode-number {
+  font-weight: bold;
+  color: #ff66a3;
+}
+
+.episode-title {
+  margin-top: 0.3rem;
+  font-size: 0.9rem;
+}
+
+/* === BACK BUTTON === */
+.back-btn {
+  display: inline-block;
+  margin-top: 2rem;
+  padding: 0.6rem 1.2rem;
+  background: #ff66a3;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background 0.3s ease;
+}
+
+.back-btn:hover {
+  background: #ff4d91;
+}

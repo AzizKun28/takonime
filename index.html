@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>takonime</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>🐙takonime</h1>
+    <p>Selamat Datang di takonime, Selamat menonton minna!</p>
+  </header>
+
+  <!-- 🔍 Kolom Pencarian -->
+  <div class="search-box">
+    <input type="text" id="searchInput" placeholder="Ketik nama anime...">
+    <button id="searchBtn">Cari</button>
+  </div>
+
+  <!-- 🔥 Anime On-going Section -->
+  <section class="ongoing-section" id="ongoingSection">
+    <h2>🔥 Anime Sedang Tayang dan Akan Tayang</h2>
+    <div id="ongoingContainer" class="anime-grid"></div>
+  </section>
+
+  <!-- 🔎 Hasil Pencarian -->
+  <section id="searchResultsSection" class="hidden">
+    <h2>🔍 Hasil Pencarian</h2>
+    <div id="results" class="anime-grid"></div>
+  </section>
+
+  <!-- 📺 Detail Anime -->
+  <section id="animeDetailSection" class="hidden anime-detail">
+    <button id="backBtn" class="back-btn">⬅ Kembali</button>
+    <div id="animeDetailContent"></div>
+  </section>
+
+  <div id="statusMessage" class="message"></div>
+
+  <footer>© 2025 takonime | Powered by Jikan API</footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
